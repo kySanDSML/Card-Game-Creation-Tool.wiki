@@ -18,24 +18,24 @@ You can also make games similar to Slay the Spire or Across the Obelisk, where y
 
 ***
 
-##What features does the CGCT currently have?
+## What features does the CGCT currently have?
 
-###Actions! 
+### Actions! 
 Think of (do effect) to (target type) cards. With the ActionTargetPair type, all you need to do to add new actions, or targetable types, is to implement the new targeting to locate target(s) and verify the target for the targeting system. For actions, you can program in a new effect, or combine effects and name it as a new effect [for cases where you might want to name the combo instead of having both action types printed].
 
-###Castables!
+### Castables!
 These are cards that do not get placed on the field, but may alter, damage, or otherwise affect the field in ways that don't require them to be placed. Think, spells, playable attacks, effect applicators.
 
-###Summons!
+### Summons!
 These are placeable cards, like minions or monsters that go on the field. They typically have health and attack values (or can be extended to operate differently or add additional base stats to be displayed). They stick on the field and are typically targetable by other summons and castables.
 
-###Energy Mechanics!
+### Energy Mechanics!
 Although not all games have energy mechanics (some have per-turn card category limits), energy limits and card-playing requirements are in place and can be modified. Several basic types of energy regeneration or accumulation do come with CGCT. Do you gain more max energy each turn? Do you regen up to max or by an amount? Is there no regen at all? To define a new energy generation rule not included in the basic CGCT, you can simply expand upon the foundation.
 
 
 ***
 
-##What's the End Goal of CGCT?
+## What's the End Goal of CGCT?
 
 CGCT is mainly intended as a solo project to help me better understand the unity framework and systems within it that can be used to lay basic foundations that can be reused in many games. It's not perfect, nor is it the most complicated set of tools, but it's very flexible and modifiable since it exists as a set of scripts that can be freely modified and extended to meet the user's needs. It's a semester-long project that can maybe help some people get their simple games off the ground a bit easier. 
 
