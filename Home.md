@@ -21,7 +21,7 @@ You can also make games similar to Slay the Spire or Across the Obelisk, where y
 ## What features does the CGCT currently have?
 
 ### Actions! 
-Think of (do effect) to (target type) cards. With the ActionTargetPair type, all you need to do to add new actions, or targetable types, is to implement the new targeting to locate target(s) and verify the target for the targeting system. For actions, you can program in a new effect, or combine effects and name it as a new effect [for cases where you might want to name the combo instead of having both action types printed].
+Think of (do effect) to (target type) cards. With many defaults already implemented, and the ActionTargetPair type, all you need to do to add new actions, or targetable types, is to implement the new targeting to locate target(s) and verify the target for the targeting system. For actions, you can program in a new effect, or combine effects and name it as a new effect [for cases where you might want to name the combo instead of having both action types printed].
 
 ### Castables!
 These are cards that do not get placed on the field, but may alter, damage, or otherwise affect the field in ways that don't require them to be placed. Think, spells, playable attacks, effect applicators.
