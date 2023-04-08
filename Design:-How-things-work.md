@@ -4,7 +4,7 @@
 The base card holds all your card info (as well as displays in words, what your card does/has). If you want to display/contain more information or change the layout of the card prefab, then you can simply create a new prefab card, add more display fields to the visual card, then extend the base card class types (ScriptableSummon, ScriptableCast) and CardSetup as necessary. Summoned cards will lose their energy cost display when summoned.
 
 ## Game Controller
-The base of the "game" is the game controller. As this is not a "game" but a mechanic starter pack, the game controller is bare-bones, and functions as an example of how extant mechanics in the game can be controlled. It changes turns and holds basic states of the game that one would normally expect from a card game (Player X, Player X turn, Game Start, etc...). 
+The base of the "game" is the game controller. As this is not a "game" but a mechanic starter pack, the game controller is bare-bones, and functions as an example of how extant mechanics in the game can be controlled. It changes turns and holds basic states of the game that one would normally expect from a card game (Player X Win, Player X turn, Game Start, etc...). 
 
 ## Players
 Players are a parent game object that ultimately holds all the player-specific game objects. As Player0 contains Player0's hand deck and hand, this would make it easier to extend the game to hide views of Player 0 from Player 1 (and vise versa) so they don't see each other's hand. But for now, this simply functions as a place to draw cards to and drag cards from.
